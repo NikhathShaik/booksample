@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Recommendations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: antiquewhite;
+    }
+
+    header {
+      background-color: rgba(139, 69, 19, 0.904);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .book-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 2rem;
+      gap: 1.5rem;
+    }
+
+    .book-card {
+      background-color: ivory;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .book-card:hover {
+      transform: scale(1.03);
+    }
+
+    .book-card img {
+      width: 150px;
+      height: 220px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+    }
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Book Recommendations</h1>
+  </header>
+
+  <main class="book-container">
+    <div class="book-card">
+      <img src="whitenights.jpg" alt="White Nights">
+      <h2>White Nights</h2>
+      <p><strong>Author:</strong> Fyodor Dostoevsky</p>
+      <p>A lonely dreamer meets a mysterious woman over four nights in St. Petersburg.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="neverknownmen.jpeg" alt="I Who Have Never Known Men">
+      <h2>I Who Have Never Known Men</h2>
+      <p><strong>Author:</strong> Jacqueline Harpman</p>
+      <p>A haunting tale of a woman who escapes captivity and confronts a strange world.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="kafka.jpg" alt="The Metamorphosis">
+      <h2>The Metamorphosis</h2>
+      <p><strong>Author:</strong> Franz Kafka</p>
+      <p>A man wakes up to find himself turned into a giant insect, altering his life forever.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="vegetarian.jpg" alt="The Vegetarian">
+      <h2>The Vegetarian</h2>
+      <p><strong>Author:</strong> Han Kang</p>
+      <p>A woman’s refusal to eat meat spirals into a surreal and disturbing transformation.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="history.jpeg" alt="The Secret History">
+      <h2>The Secret History</h2>
+      <p><strong>Author:</strong> Donna Tartt</p>
+      <p>A group of elite students descend into moral darkness after committing a murder.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="crime.jpg" alt="Crime and Punishment">
+      <h2>Crime and Punishment</h2>
+      <p><strong>Author:</strong> Fyodor Dostoevsky</p>
+      <p>A psychological journey of a student who commits murder and seeks redemption.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="boneblack.jpg" alt="Bone Black">
+      <h2>Bone Black</h2>
+      <p><strong>Author:</strong> bell hooks</p>
+      <p>A poetic memoir of a Black girlhood filled with pain, power, and self-discovery.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="smallboat.jpg" alt="Small Boat">
+      <h2>Small Boat</h2>
+      <p><strong>Author:</strong> Not Specified</p>
+      <p>A quiet yet moving reflection on identity and emotional drift through life.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="hat.jpg" alt="A Leopard-Skin Hat">
+      <h2>A Leopard-Skin Hat</h2>
+      <p><strong>Author:</strong> Anne Serre</p>
+      <p>A mysterious woman in a leopard-skin hat disrupts the narrator’s orderly life.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="girl.jpg" alt="Mouchette">
+      <h2>Mouchette</h2>
+      <p><strong>Author:</strong> Georges Bernanos</p>
+      <p>The tragic story of a young girl navigating suffering and brutality in silence.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="daughter.jpg" alt="Daughter">
+      <h2>Daughter</h2>
+      <p><strong>Author:</strong> Claudia Dey</p>
+      <p>A surreal and lyrical novel about the haunting relationship between a father and daughter.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="pearl.jpg" alt="The Pearl">
+      <h2>The Pearl</h2>
+      <p><strong>Author:</strong> John Steinbeck</p>
+      <p>A fisherman’s discovery of a priceless pearl brings unexpected consequences.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="ripe.jpg" alt="Ripe">
+      <h2>Ripe</h2>
+      <p><strong>Author:</strong> Sarah Rose Etter</p>
+      <p>A young woman unravels under pressure in a surreal tech-dystopia.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="littlewomen.jpg" alt="Little Women">
+      <h2>Little Women</h2>
+      <p><strong>Author:</strong> Louisa May Alcott</p>
+      <p>The timeless story of four sisters growing up with dreams, struggles, and love.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="angel.jpg" alt="Angel">
+      <h2>Angel</h2>
+      <p><strong>Author:</strong> Elizabeth Taylor</p>
+      <p>The rise and fall of an eccentric writer who loses touch with reality.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="heart.jpg" alt="The True Heart">
+      <h2>The True Heart</h2>
+      <p><strong>Author:</strong> Sylvia Townsend Warner</p>
+      <p>A reimagined fairy tale about love, class, and belief in destiny.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="cat.jpg" alt="Lost Cat">
+      <h2>Lost Cat</h2>
+      <p><strong>Author:</strong> Caroline Paul</p>
+      <p>A humorous and heartfelt memoir about love, loss, and tracking a runaway cat.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="sula.jpg" alt="Sula">
+      <h2>Sula</h2>
+      <p><strong>Author:</strong> Toni Morrison</p>
+      <p>A powerful story of friendship, betrayal, and Black womanhood in a tight-knit town.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="kites.jpg" alt="The Kites">
+      <h2>The Kites</h2>
+      <p><strong>Author:</strong> Romain Gary</p>
+      <p>A boy’s coming-of-age tale set against the backdrop of Nazi-occupied France.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="newme.jpg" alt="The New Me">
+      <h2>The New Me</h2>
+      <p><strong>Author:</strong> Halle Butler</p>
+      <p>A darkly funny look at modern alienation and the quest for personal reinvention.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="realife.jpg" alt="Real Life">
+      <h2>Real Life</h2>
+      <p><strong>Author:</strong> Brandon Taylor</p>
+      <p>A tense, quiet portrait of a queer Black scientist navigating isolation and desire.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="firstlove.jpg" alt="First Love">
+      <h2>First Love</h2>
+      <p><strong>Author:</strong> Gwendoline Riley</p>
+      <p>A raw depiction of a toxic relationship built on silence and sharp cruelty.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="idiot.jpg" alt="The Idiot">
+      <h2>The Idiot</h2>
+      <p><strong>Author:</strong> Elif Batuman</p>
+      <p>A college freshman drifts through love and language in a clever coming-of-age story.</p>
+    </div>
+
+    <div class="book-card">
+      <img src="face.webp" alt="If I Had Your Face">
+      <h2>If I Had Your Face</h2>
+      <p><strong>Author:</strong> Frances Cha</p>
+      <p>Four women in Seoul navigate beauty, class, and survival in a competitive world.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Book reviews.</p>
+  </footer>
+
+   <div id="bookModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.7); z-index:999; align-items:center; justify-content:center;">
+    <div style="background:white; padding:2rem; max-width:600px; width:90%; border-radius:10px; position:relative;">
+      <span id="closeModal" style="position:absolute; top:10px; right:15px; font-size:20px; cursor:pointer;">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="" style="width:150px; height:220px; object-fit:cover; margin-bottom:1rem; border-radius:5px;">
+      <p id="modalDescription"></p>
+      <h3>Leave a Review</h3>
+      <textarea id="reviewInput" placeholder="Write your review..." style="width:100%; height:100px; margin-bottom:10px;"></textarea>
+      <button onclick="submitReview()" style="padding:0.5rem 1rem; background-color:#8b4513; color:white; border:none; border-radius:5px;">Submit</button>
+      <div id="reviewOutput" style="margin-top:1rem;"></div>
+    </div>
+  </div>
+
+   <script>
+    const bookCards = document.querySelectorAll('.book-card');
+    const modal = document.getElementById('bookModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalImage = document.getElementById('modalImage');
+    const modalDescription = document.getElementById('modalDescription');
+    const closeModal = document.getElementById('closeModal');
+    const reviewOutput = document.getElementById('reviewOutput');
+    const reviewInput = document.getElementById('reviewInput');
+
+    const bookDetails = {
+      "White Nights": "A romantic short story by Dostoevsky about a lonely man and a woman he meets over four nights. It's a story of dreams, love, and melancholy in St. Petersburg.",
+      "I Who Have Never Known Men": "A chilling tale of women imprisoned underground without explanation. It explores isolation, gender, memory, and resilience in a dystopian setting.",
+      "The Metamorphosis": "Gregor Samsa wakes up transformed into a giant insect, sparking themes of alienation, duty, and the fragility of family ties."
+    };
+
+    bookCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const title = card.querySelector('h2').innerText;
+        const image = card.querySelector('img').src;
+        modalTitle.innerText = title;
+        modalImage.src = image;
+        modalDescription.innerText = bookDetails[title] || "More details will be available soon.";
+        reviewInput.value = '';
+        reviewOutput.innerHTML = '';
+        modal.style.display = 'flex';
+      });
+    });
+
+    closeModal.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+    function submitReview() {
+      const review = reviewInput.value.trim();
+      if (review) {
+        reviewOutput.innerHTML = `<p><strong>Your Review:</strong> ${review}</p>`;
+        reviewInput.value = '';
+      } else {
+        alert("Please enter a review.");
+      }
+    }
+
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
+
+    
+
+
+
